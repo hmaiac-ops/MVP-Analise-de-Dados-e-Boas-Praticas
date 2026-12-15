@@ -123,7 +123,3 @@ A declaração de uso de ferramentas de IA está na Seção 6.3 do notebook.
 
 - IBM. *Telco customer churn* (IBM Sample Data Sets). IBM Community, 2019.
 - Kaggle. *Telco Customer Churn*. https://www.kaggle.com/datasets/blastchar/telco-customer-churn
-- McKinney, W. Data structures for statistical computing in Python. *Proceedings of the 9th Python in Science Conference*, p. 51–56, 2010.
-- Harris, C. R. et al. Array programming with NumPy. *Nature*, v. 585, p. 357–362, 2020.
-- Hunter, J. D. Matplotlib: a 2D graphics environment. *Computing in Science & Engineering*, v. 9, n. 3, p. 90–95, 2007.
-- Waskom, M. L. seaborn: statistical data visualization. *Journal of Open Source Software*, v. 6, n. 60, 3021, 2021.
