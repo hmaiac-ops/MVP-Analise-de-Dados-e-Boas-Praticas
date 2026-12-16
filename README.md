@@ -75,7 +75,7 @@ A semente aleatória está fixada em 42 (`SEED`), embora este MVP não tenha eta
 3. **Ambiente e carregamento:** importações, versões das bibliotecas e leitura dos dados.
 4. **Análise exploratória:** dimensões, tipos e qualidade dos dados (ausências, duplicidades, inconsistências e valores extremos), estatísticas descritivas, distribuição das classes, seis figuras com interpretação e tabelas de verificação por estratos.
 5. **Pré-processamento e decisões:** plano e prevenção de vazamento, decisões D1 a D3 com comparação entre alternativas, e estado final dos dados.
-6. **Respostas e conclusão:** resposta a cada pergunta, limitações, próximos passos, referências e declaração de uso de IA.
+6. **Respostas e conclusão:** resposta a cada pergunta, limitações, próximos passos e referências.
 7. **Checklist de entrega:** onde cada item do enunciado está no notebook.
 
 ## Principais resultados
@@ -115,11 +115,10 @@ Nenhuma transformação aprende parâmetros a partir dos dados, por isso não fo
 - Avaliar modelos de classificação com métricas adequadas ao desbalanceamento (recall, F1 ou AUC).
 - Investigar o perfil dos clientes de fibra óptica, que combinam mensalidade alta e churn de 41,89%.
 
-## Uso de IA
-
-A declaração de uso de ferramentas de IA está na Seção 6.3 do notebook.
-
 ## Referências
 
-- IBM. *Telco customer churn* (IBM Sample Data Sets). IBM Community, 2019.
-- Kaggle. *Telco Customer Churn*. https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+- IBM. *Telco customer churn* (IBM Sample Data Sets). IBM Community, 2019. Disponível em: https://community.ibm.com/community/user/businessanalytics/blogs/steven-macko/2019/07/11/telco-customer-churn-1113
+- Kaggle. *Telco Customer Churn* (arquivo `WA_Fn-UseC_-Telco-Customer-Churn.csv`). Disponível em: https://www.kaggle.com/datasets/blastchar/telco-customer-churn. Acesso em: 23 nov. 2026.
+- Enunciado e template do MVP da disciplina de Análise de Dados e Boas Práticas (estrutura do notebook).
+
+As bibliotecas utilizadas e suas versões estão listadas na seção "Como reproduzir".
