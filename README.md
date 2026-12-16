@@ -1,4 +1,4 @@
-# MVP — Análise de Dados e Boas Práticas
+# MVP - Análise de Dados e Boas Práticas
 
 **Análise exploratória e pré-processamento de dados de evasão de clientes (*churn*) em telecomunicações**
 
@@ -44,7 +44,7 @@ O dicionário completo das variáveis está na Seção 2.2 do notebook.
 | Arquivo | Descrição |
 |---|---|
 | `README.md` | Este arquivo |
-| Notebook `.ipynb` | Relatório completo do MVP, com código, interpretações e decisões |
+| `MVP_Análise_de_Dados_e_Boas_Práticas__40530010055_20260_02.ipynb` | Relatório completo do MVP, com código, interpretações e decisões |
 | `WA_Fn-UseC_-Telco-Customer-Churn.csv` | Dados originais, lidos pelo notebook |
 
 ## Como reproduzir
@@ -95,7 +95,7 @@ Todos os resultados descrevem associações observadas nesta amostra. Não indic
 |---|---|
 | **D1** — `TotalCharges` | A coluna vem como texto e tem 11 valores em branco, todos em clientes com `tenure == 0`. Foi convertida para número, com os valores em branco preenchidos com 0. Alternativas comparadas: mediana, remover as 11 linhas e manter ausente. |
 | **D2** — Faixas de `tenure` | Criação de quatro faixas fixas (`0-12m`, `13-24m`, `25-48m`, `49-72m`). Comparadas com quartis (`pd.qcut`). |
-| **D3** — Codificação | A base codificada passou de 51 para 27 colunas, com o alvo `Churn` separado em 0/1 e sem colunas redundantes. Comparada com um `get_dummies` direto, que gerava 29 pares de colunas perfeitamente colineares. |
+| **D3** — Codificação | A codificação escolhida gera 27 colunas (26 variáveis explicativas e o alvo `Churn` em 0/1), sem colunas redundantes. Foi comparada com um `get_dummies` direto, que geraria 51 colunas, com 29 pares de colunas perfeitamente colineares. |
 
 O notebook mantém três versões dos dados: `df_raw` (original, nunca alterada), `df_prep` (legível, com tipos corrigidos) e `df_encoded` (numérica, para uso futuro).
 
