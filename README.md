@@ -44,7 +44,7 @@ O dicionário completo das variáveis está na Seção 2.2 do notebook.
 | Arquivo | Descrição |
 |---|---|
 | `README.md` | Este arquivo |
-| `MVP_Análise_de_Dados_e_Boas_Práticas__40530010055_20260_02.ipynb` | Relatório completo do MVP, com código, interpretações e decisões |
+| `MVP_Análise_de_Dados_e_Boas_Práticas__(40530010055_20260_02).ipynb` | Relatório completo do MVP, com código, interpretações e decisões |
 | `WA_Fn-UseC_-Telco-Customer-Churn.csv` | Dados originais, lidos pelo notebook |
 
 ## Como reproduzir
