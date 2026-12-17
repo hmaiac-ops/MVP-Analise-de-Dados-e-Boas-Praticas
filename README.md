@@ -99,7 +99,7 @@ Todos os resultados descrevem associações observadas nesta amostra. Não indic
 
 O notebook mantém três versões dos dados: `df_raw` (original, nunca alterada), `df_prep` (legível, com tipos corrigidos) e `df_encoded` (numérica, para uso futuro).
 
-Nenhuma transformação aprende parâmetros a partir dos dados, por isso não foi feita divisão treino/teste nesta etapa. Em uso preditivo, a divisão estratificada deve vir antes de qualquer imputação por estatística, escalonamento ou codificação ajustada.
+Neste MVP não houve modelagem nem avaliação preditiva, por isso não foi feita divisão treino/teste. Em uma etapa futura, a divisão estratificada deve vir antes do ajuste de codificação, preenchimento por estatística ou escalonamento, usando apenas os dados de treino.
 
 ## Limitações
 
