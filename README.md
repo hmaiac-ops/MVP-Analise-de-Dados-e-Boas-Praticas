@@ -1,4 +1,4 @@
-# MVP - Análise de Dados e Boas Práticas
+# MVP — Análise de Dados e Boas Práticas
 
 **Análise exploratória e pré-processamento de dados de evasão de clientes (*churn*) em telecomunicações**
 
