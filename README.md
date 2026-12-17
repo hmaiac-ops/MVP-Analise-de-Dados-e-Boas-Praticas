@@ -4,7 +4,7 @@
 
 Autor: Hamilton Maia Christovam
 Dataset: *Telco Customer Churn* (IBM Sample Data Sets)
-Notebook no Google Colab: [https://colab.research.google.com/drive/1yHx7zZHrUp74SmuMLamNOGjOm3cM4JeB](https://colab.research.google.com/github/hmaiac-ops/MVP-Analise-de-Dados-e-Boas-Praticas/blob/main/MVP_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas_(40530010055_20260_02).ipynb#scrollTo=mvp-001)
+Notebook no Google Colab: https://colab.research.google.com/github/hmaiac-ops/MVP-Analise-de-Dados-e-Boas-Praticas/blob/main/MVP_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas_(40530010055_20260_02).ipynb#scrollTo=mvp-001
 
 ---
 
